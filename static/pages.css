@@ -1,0 +1,12 @@
+.entries > [data-id] + [data-id] { border-top: 1px solid var(--line) }
+.listings .saved-note { margin-top: 8px }
+.site-nav .icon, .mobile-nav .icon { width: .9em; height: .9em; margin-left: .25em }
+.source-list article { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 14px }
+.source-list h2 small { color: var(--muted); font-weight: 400; margin-left: auto; font-size: .8125rem }
+.source-list h2 a { overflow-wrap: anywhere }
+.source-list h2 .icon { flex: none }
+@media (max-width: 650px) {
+  .source-list h2 a { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; padding-block: 14px }
+  .source-list h2 a small { grid-column: 1; margin: 0 }
+  .source-list h2 a .icon { grid-column: 2; grid-row: 1 / 3 }
+}

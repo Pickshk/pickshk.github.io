@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+  <title>INFO GAP KILLER</title>
+  <style>:root{color:#141414}@media(prefers-color-scheme:dark){:root{color:#f6f6f6}}</style>
+  <circle cx="16" cy="16" r="14.5"/>
+  <path d="M16 1.5V5M30.5 16H27M16 30.5V27M1.5 16H5"/>
+  <path d="M23.7 8.3 18.7 18.7 8.3 23.7 13.3 13.3Z"/>
+  <path fill="currentColor" stroke="none" d="M23.7 8.3 18.7 18.7 13.3 13.3Z"/>
+</svg>
