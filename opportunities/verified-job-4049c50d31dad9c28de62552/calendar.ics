@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:160844db-7f9d-5eb6-a8f4-7e4ce72d9acd
+DTSTAMP:20261226T182353Z
+SEQUENCE:6
+DTSTART;VALUE=DATE:20270430
+SUMMARY:Application deadline · 2027 HSBC Hong Kong Student Work Placement
+DESCRIPTION:2027-04-30\nAll majors · Full-time Jul–Dec 2027 · Existing 
+ work rights required. No visa sponsorship. · May close early
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

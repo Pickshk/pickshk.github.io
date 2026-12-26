@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:eef20dfa-19fe-5e74-b053-b54ad16c60ff
+DTSTAMP:20261226T182353Z
+SEQUENCE:5
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Application deadline · HORIZONS Program – Retail Management Trai
+ nee | Hong Kong [2027 Intake]
+DESCRIPTION:2027-03-31\nUnder 5 years of work experience · Interest in ret
+ ail
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

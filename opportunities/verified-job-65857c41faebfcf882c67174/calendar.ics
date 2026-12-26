@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:bfa6cd31-c0c9-5e7a-8182-70e433d2c224
+DTSTAMP:20261226T182353Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270103
+SUMMARY:Application deadline · Executive Trainee 2027
+DESCRIPTION:2027-01-03\nDegree required. Current students’ eligibility is
+  unconfirmed. · All majors · Up to 3 years of work experience · Cantone
+ se\, English and Mandarin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

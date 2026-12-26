@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:b19b45dc-0fbe-5bf8-8076-3d6ab173e84a
+DTSTAMP:20261226T182353Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Application deadline · Project Management Trainee Programme
+DESCRIPTION:2027-01-15\nFinal year or graduated within 2 years · Relevant 
+ disciplines include building services engineering
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:ffcd4e4e-7910-5a67-8082-5d4a687a3664
+DTSTAMP:20261226T182353Z
+SEQUENCE:7
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Application deadline · Retail Management Trainee Program 2027
+DESCRIPTION:2027-03-31\nAll majors · Native Cantonese required · Cantones
+ e\, English and Mandarin · Apply by email as directed in the posting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

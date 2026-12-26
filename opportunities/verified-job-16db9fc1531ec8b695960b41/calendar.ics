@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:1bd140b5-4554-5edb-a697-729e92abb682
+DTSTAMP:20261226T182353Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Application deadline · Management Trainee Program 2027
+DESCRIPTION:2026-12-31\nAll majors · Under 2 years of full-time experience
+  · Cantonese\, English and Mandarin · Interest in retail
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

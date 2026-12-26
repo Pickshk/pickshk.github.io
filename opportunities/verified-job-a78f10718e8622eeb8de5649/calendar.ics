@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PolyU Gap//Opportunities//EN
+BEGIN:VEVENT
+UID:ed2c1bfa-569d-5676-ac3e-f3b6560aa6ce
+DTSTAMP:20261226T182353Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Application deadline · Group Management Trainee Programme\, 2027 i
+ ntake
+DESCRIPTION:2027-01-31\nHonours degree or above · Up to 2 years of work ex
+ perience · Cantonese\, English and Mandarin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
