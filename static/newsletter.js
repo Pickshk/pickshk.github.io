@@ -2,7 +2,7 @@
 (() => {
   const root = document.querySelector('[data-newsletter]');
   if (!root) return;
-  const storageKey = 'gapkiller.preview.v1';
+  const storageKey = 'picks.preview.v1';
   const settings = root.querySelector('[data-local-settings]');
   const digest = root.querySelector('[data-local-digest]');
   const error = root.querySelector('[data-local-error]');

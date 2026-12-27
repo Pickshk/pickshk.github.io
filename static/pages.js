@@ -1,6 +1,6 @@
 (() => {
 // Static pages never submit a search term or a bookmark to a server.
-const storageKey = 'gapkiller.saved.v1';
+const storageKey = 'picks.saved.v1';
 const search = document.querySelector('input[type="search"]');
 const filters = [...document.querySelectorAll('[data-filter]')];
 const savedOnly = document.querySelector('[data-saved-only]');
